@@ -33,19 +33,24 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB3aWR0aD0iMzAuMzEwODgxbW0iIGhlaWdodD0iMjYuMDAwMDA0bW0iIHZpZXdCb3g9IjAgMCAzMC4zMTA4ODEgMjYuMDAwMDA0IiB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTkuMDkzMjYzMywtODIuMjQ5OTkyKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTYuNDk1MTkwMywtNDIuMjUwMDAyKSI+PHBhdGggc3R5bGU9ImZpbGw6I2ZmZmZmZjtmaWxsLW9wYWNpdHk6MTtzdHJva2Utd2lkdGg6MC4zMTMwNiIgZD0ibSAxNS41ODg0NTQsMTMwIDYuMDYyMTgsLTIuNTAwMDEgViAxNDcuNSBsIC02LjA2MjE4LC0yLjUwMDAxIHoiLz48cGF0aCBzdHlsZT0iZmlsbDojZTBjMGUwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZS13aWR0aDowLjI2NDU4MyIgZD0ibSAxNS41ODg0NTcsMTQ1IDIzLjM4MjY4NSwtMjAuNSA0LjMzMDEyNyw1LjUgLTIxLjY1MDYzNSwxNy41IHoiLz48cGF0aCBzdHlsZT0iZmlsbDojZjBkOGYwO2ZpbGwtb3BhY2l0eToxO3N0cm9rZS13aWR0aDowLjI2NDU4MyIgZD0ibSAxNS41ODg0NTcsMTMwIDIzLjM4MjY4NSwyMC41IDQuMzMwMTI3LC01LjUwMDAxIEwgMjEuNjUwNjM0LDEyNy41IFoiLz48cGF0aCBzdHlsZT0iZmlsbDojZmZmZmZmO2ZpbGwtb3BhY2l0eToxO3N0cm9rZS13aWR0aDowLjE5MzIyNCIgZD0ibSAzOC45NzExNDIsMTI0LjUgdiAyNiBsIDYuOTI4MTk2LC01LjUwMDAxIFYgMTMwIFoiLz48L2c+PC9nPjwvc3ZnPg==&logoColor=white)
 
 ---
 
 ## 🚀 My Projects
 
+### C# 
 | Project | Description | Stack |
 |---|---|---|
-| [Kaz.Operations](https://github.com/bronsk1y/Kaz.Operations) | Utility library for .NET Framework 4.7.2 | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) |
+| [Kaz.Operations](https://github.com/bronsk1y/Kaz.Operations) | Utility library for .NET Framework 4.7.2. | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) |
 | [Kaz.Operations.Text.RegularExpressions](https://github.com/bronsk1y/Kaz.Operations.Text.RegularExpressions) | Extends the working field for Kaz.Operations.Text by adding a fluent API builder for Regular Expressions. | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-[Kaz.Operations.Text.Tokenizing](https://github.com/bronsk1y/Kaz.Operations.Text.Tokenizing) | Extends the working field for Kaz.Operations.Text by adding a tokenizer class. | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+[Kaz.Operations.Text.Tokenizing](https://github.com/bronsk1y/Kaz.Operations.Text.Tokenizing) | Extends the working field for Kaz.Operations.Text by adding a tokenizer class. | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 | [Kaz.Http](https://github.com/bronsk1y/Kaz.Http) | Resilient HTTP client for .NET 6+ with retry, caching, rate limiting, circuit breaker, bulkhead isolation, fallback routing, telemetry, and request signing. | ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) |
 
+### Python
+| Project | Description | Stack |
+|---|---|---|
+| [fsj](https://github.com/bronsk1y/fsj) | Create and manage a simple JSON database file. | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) |
+| 
 ---
 
 <!--
