@@ -49,7 +49,7 @@
 ### Python
 | Project | Description | Stack |
 |---|---|---|
-| [fsj](https://github.com/bronsk1y/fsj) | Create and manage a simple JSON database file. | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) |
+| [fjs](https://github.com/bronsk1y/fjs) | Create and manage a simple JSON database file. | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) |
 
 ---
 
