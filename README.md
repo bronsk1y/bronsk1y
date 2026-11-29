@@ -13,16 +13,10 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Building **[Kaz.Operations](https://github.com/bronsk1y/Kaz.Operations)** and **[Kaz.Http](https://github.com/bronsk1y/Kaz.Http)**
-- 🌱 Currently diving into **MAUI** to build cross-platform apps
-- 🤝 Open to collaboration and contributions on my repositories
+- 🔭 Building **[Kaz.Operations](https://github.com/bronsk1y/NuPacker)** and NuGet libraries
+- 🌱 Currently diving in MAUI Blazor Hybrid 
+- 🤝 Open to collaboration and contributions on my repositories 
 - 💬 Ask me about **C#**, **.NET**, or anything library design
----
-
-## 🌐 Socials
-
-[![NuGet](https://img.shields.io/badge/NuGet-Bronsk1y-blue?logo=nuget)](https://www.nuget.org/profiles/Bronsk1y)
-
 ---
 
 ## 💻 Tech Stack
