@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Building **[Kaz.Operations](https://github.com/bronsk1y/NuPacker)** and NuGet libraries
+- 🔭 Building **[Kaz.Operations](https://github.com/bronsk1y/NuPacker)** and my other NuGet libraries
 - 🌱 Currently diving in MAUI Blazor Hybrid 
 - 🤝 Open to collaboration and contributions on my repositories 
 - 💬 Ask me about **C#**, **.NET**, or anything library design
